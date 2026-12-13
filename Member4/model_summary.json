@@ -1,0 +1,55 @@
+{
+  "dataset": "student-por.csv",
+  "dataset_source": "https://archive.ics.uci.edu/static/public/320/student+performance.zip",
+  "dataset_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "target": "G3",
+  "seed": 42,
+  "selection_metric": "lowest repeated training-CV RMSE",
+  "selected_models": {
+    "A": "Gradient Boosting Regressor",
+    "B": "Ridge Regression"
+  },
+  "test_metrics": [
+    {
+      "Track": "A",
+      "Role": "Baseline",
+      "Model": "Mean-grade baseline",
+      "MAE": 2.426322810137839,
+      "RMSE": 3.44366907136031,
+      "R\u00b2": -0.00047263265992669723
+    },
+    {
+      "Track": "A",
+      "Role": "Selected regressor",
+      "Model": "Gradient Boosting Regressor",
+      "MAE": 2.0637078294680435,
+      "RMSE": 3.08441273151472,
+      "R\u00b2": 0.19738482387291034
+    },
+    {
+      "Track": "B",
+      "Role": "Baseline",
+      "Model": "Mean-grade baseline",
+      "MAE": 2.426322810137839,
+      "RMSE": 3.44366907136031,
+      "R\u00b2": -0.00047263265992669723
+    },
+    {
+      "Track": "B",
+      "Role": "Selected regressor",
+      "Model": "Ridge Regression",
+      "MAE": 0.7629193835134706,
+      "RMSE": 1.2285289074983055,
+      "R\u00b2": 0.8726692922631452
+    },
+    {
+      "Track": "B",
+      "Role": "Benchmark",
+      "Model": "G2 passthrough benchmark",
+      "MAE": 0.6153846153846154,
+      "RMSE": 1.1635489477654792,
+      "R\u00b2": 0.8857827476038339
+    }
+  ],
+  "sklearn_version": "1.6.1"
+}
