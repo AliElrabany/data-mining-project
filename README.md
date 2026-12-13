@@ -4,3 +4,4 @@
 
 - **Person 1** — [@Othman-5](https://github.com/Othman-5)
 - **Person 4** — [Ali Elrabbany (@AliElrabany)](https://github.com/AliElrabany)
+- **Person 5** — [@samagomail-ux](https://github.com/samagomail-ux)
