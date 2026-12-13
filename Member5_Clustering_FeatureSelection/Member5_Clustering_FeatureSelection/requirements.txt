@@ -1,0 +1,10 @@
+# Shared environment for ALL members (Python 3.11+)
+# scikit-learn must match: the saved .joblib models were created with 1.9.1
+numpy
+pandas>=2.0,<3
+scikit-learn==1.9.1
+matplotlib>=3.6
+seaborn
+joblib
+ipython
+jupyter
