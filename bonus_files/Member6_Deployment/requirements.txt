@@ -1,0 +1,7 @@
+streamlit
+plotly
+anthropic
+numpy
+pandas>=2.0,<3
+scikit-learn==1.9.1
+joblib
